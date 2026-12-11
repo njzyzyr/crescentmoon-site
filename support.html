@@ -24,9 +24,12 @@
 <p>不要把带附件的文件夹直接拖进库文件夹；那样 App 不会猜路径，也不会自动改链接。</p>
 <p><strong>回收站怎么清空？</strong></p>
 <p>删除的笔记先进回收站，可以整篇恢复；要彻底删掉，可在「设置 → 存储 → 回收站」点「清空回收站…」（有二次确认，清空后无法恢复）。App 不会自动清空。</p>
-<p><strong>怎么让 Claude Desktop / Cursor 用我的笔记？</strong></p>
-<p>打开「设置 → AI 接入」，打开开关（默认只读），点「复制接入配置」，把配置粘进 AI 客户端的 MCP 配置里即可。</p>
-<p>服务只在本机（127.0.0.1）监听、默认关闭，配置里带访问 token；关掉开关或退出 App 就停止。App 不会把笔记发到任何服务器。</p>
+<p><strong>怎么让 Claude Desktop / Cursor / WorkBuddy 用我的笔记？</strong></p>
+<p>打开「设置 → AI 接入」，打开开关（默认只读），点「复制接入配置」，把这段配置粘进 AI 客户端的 MCP 服务配置里即可。</p>
+<ul>
+<li>Claude Desktop / Cursor：直接粘贴（<code>url</code> + <code>headers</code> 形态）。</li>
+<li>WorkBuddy：在「插件 → MCP 服务器 → 配置 MCP」里粘贴同一条；WorkBuddy 支持 <code>type: &quot;http&quot;</code> + <code>headers</code>。 服务只在本机（127.0.0.1）监听、默认关闭，配置里带访问 token；关掉开关或退出 App 就停止。App 不会把笔记发到任何服务器。 换库后不用重配；token 变了就在 AI 客户端里更新一次。</li>
+</ul>
 <p><strong>如何备份？</strong></p>
 <p>库就是普通文件夹，直接用访达复制/压缩即可；<code>.md</code> 是唯一正文格式。</p>
 <p><strong>支持哪些系统？</strong></p>
