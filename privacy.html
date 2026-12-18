@@ -16,11 +16,11 @@
 <h2>1. 我们处理什么</h2>
 <ul>
 <li><strong>笔记与文件</strong>：只读写你选择的库文件夹（默认是 App 专属 iCloud Drive 容器 <code>iCloud Drive/新月笔记</code>）。文件保存在你的设备与你的 iCloud Drive 中；开发者无法访问。</li>
-<li><strong>偏好设置</strong>：窗口位置、外观、导出目录、快捷拖拽选项、Pro 体验/权益缓存等设备偏好保存在本机；纸面与库偏好（含列表显示密度、显示日期、显示篇数）保存在库根可见的 <code>library.json</code> 里，随库一起走，不写进笔记正文。</li>
+<li><strong>偏好设置</strong>：窗口位置、外观、导出目录、快捷拖拽选项、专业版体验/权益缓存等设备偏好保存在本机；纸面与库偏好（含列表显示密度、显示日期、显示篇数）保存在库根可见的 <code>library.json</code> 里，随库一起走，不写进笔记正文。</li>
 <li><strong>文件元数据</strong>：为了排序、显示时间、检测外部改动，应用读取文件时间戳与大小；只在本机使用。</li>
 <li><strong>系统运行时间</strong>：仅用于防止误触重复打开链接的本机判断，不保存、不上传。</li>
 <li><strong>本机 AI 接入配置与日志</strong>：你主动开启「AI 接入」后，App 在本机保存访问 token、只读/可写与笔记本锁配置，并在本机保存最近工具活动记录（用于设置页显示）。这些只在本机，不上传。</li>
-<li><strong>Pro 权益与体验状态</strong>：购买/恢复/体验后，App 在本机缓存权益状态与体验起始时间，用于离线时继续判断；实际交易由 Apple 的 App Store 处理。</li>
+<li><strong>专业版权益与体验状态</strong>：购买/恢复/体验后，App 在本机缓存权益状态与体验起始时间，用于离线时继续判断；实际交易由 Apple 的 App Store 处理。</li>
 </ul>
 <h2>2. 我们不做什么</h2>
 <ul>
@@ -34,25 +34,25 @@
 <h2>3. Apple 系统服务（App Store、iCloud 等）</h2>
 <ul>
 <li><strong>iCloud Drive</strong>：如果你使用默认库或把库放在 iCloud Drive，文件由 Apple 的 iCloud Drive 在你的设备间同步；同步由系统负责，适用 Apple 的隐私政策。开发者不经过任何自建服务器。</li>
-<li><strong>App Store 内购与体验</strong>：Pro 买断和 14 天 Pro 体验通过 Apple 的 App Store / StoreKit 完成。你使用 Apple ID 付款或开通体验；支付方式、账单、退款与购买记录由 Apple 处理，<strong>开发者不会收到你的银行卡号、账单地址或 Apple ID 密码</strong>。App 会向 Apple 查询商品信息、校验交易/权益并恢复购买；App 自身不建立开发者账号或订单数据库，也不收集你的姓名、邮箱或付款信息。</li>
+<li><strong>App Store 内购与体验</strong>：专业版买断和 14 天专业版体验通过 Apple 的 App Store / StoreKit 完成。你使用 Apple ID 付款或开通体验；支付方式、账单、退款与购买记录由 Apple 处理，<strong>开发者不会收到你的银行卡号、账单地址或 Apple ID 密码</strong>。App 会向 Apple 查询商品信息、校验交易/权益并恢复购买；App 自身不建立开发者账号或订单数据库，也不收集你的姓名、邮箱或付款信息。</li>
 <li><strong>系统能力</strong>：预览、打印、在访达中显示、文件选择框等由 macOS 提供；App 只在你操作时使用相应系统能力。</li>
 <li>除上述 Apple 系统服务与你主动开启的本机 AI 接入外，App 不为笔记功能向开发者或第三方服务器发起网络请求。</li>
 </ul>
-<h2>4. 14 天 Pro 体验与 Pro 买断</h2>
+<h2>4. 14 天专业版体验与专业版买断</h2>
 <ul>
-<li><strong>14 天 Pro 体验</strong>：通过 App Store 的 0 元非消耗型 App 内购买项目（名称 <code>14-day Trial</code>）开通。它是免费体验，不是订阅，无需付款，<strong>不会自动续费或自动扣费</strong>；每个 Apple ID 限一次，体验状态跟随 Apple ID，重装/换机后由 StoreKit 恢复。体验时长从 Apple 交易记录的 <code>originalPurchaseDate</code> 起算，到期后 Pro 功能锁定，免费版与你的笔记保持不变。</li>
-<li><strong>Pro 买断</strong>：一次性非消耗型购买（当前 ¥68，实际价格以 App Store 显示为准），不订阅。购买记录由 Apple 保存；App 通过 StoreKit 校验权益并恢复购买；开发者不接触你的付款信息。</li>
+<li><strong>14 天专业版体验</strong>：通过 App Store 的 0 元非消耗型 App 内购买项目（名称 <code>14-day Trial</code>）开通。它是免费体验，不是订阅，无需付款，<strong>不会自动续费或自动扣费</strong>；每个 Apple ID 限一次，体验状态跟随 Apple ID，重装/换机后由 StoreKit 恢复。体验时长从 Apple 交易记录的 <code>originalPurchaseDate</code> 起算，到期后专业版能力锁定，免费版与你的笔记保持不变。</li>
+<li><strong>专业版买断</strong>：一次性非消耗型购买（当前 ¥68，实际价格以 App Store 显示为准），不订阅。购买记录由 Apple 保存；App 通过 StoreKit 校验权益并恢复购买；开发者不接触你的付款信息。</li>
 <li>价格、退款、家庭共享等以 Apple App Store 的规则与页面为准；退款请通过 Apple 申请。App 与开发者不另行保存支付资料。</li>
 </ul>
 <h2>5. 数据保存、删除与保留</h2>
 <ul>
 <li>笔记与附件保存在你的库文件夹；删除 App 不会自动删除库文件，你可以在访达 / iCloud Drive 中自行删除。</li>
 <li>App 内删除笔记会先进入库里的回收站，可在「文件 → 回收站…」恢复；「清空回收站…」会永久删除（有二次确认、不可恢复）。App 不会自动清空回收站。</li>
-<li>本机偏好、AI token/配置、工具活动记录、Pro 权益缓存保存在你的 Mac 上；卸载 App 或清理对应本机支持文件可删除（具体以 macOS 行为为准）。开发者没有服务器副本可删除。</li>
+<li>本机偏好、AI token/配置、工具活动记录、专业版权益缓存保存在你的 Mac 上；卸载 App 或清理对应本机支持文件可删除（具体以 macOS 行为为准）。开发者没有服务器副本可删除。</li>
 <li>Apple 的购买记录、体验记录与退款记录由 Apple 按其政策保留；开发者无法从服务器删除，需通过 Apple 处理。</li>
 <li>开发者不保留任何笔记内容或可识别个人身份的用户数据。</li>
 </ul>
-<h2>6. 本地 AI 接入（MCP，Pro 功能）</h2>
+<h2>6. 本地 AI 接入（MCP，专业版功能）</h2>
 <ul>
 <li>默认关闭。用户可在「设置 → AI 接入」主动开启，让本机上的 AI 助手（如 Claude Desktop、Cursor）读取或编辑笔记。</li>
 <li>开启后，App 只在 <code>127.0.0.1</code>（本机回环）监听本地接口，并要求每次请求携带 App 生成的访问 token；App 自身不向任何服务器发送笔记内容。</li>
